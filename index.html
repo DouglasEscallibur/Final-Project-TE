@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect 4 | Play</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html">Connect <span>4</span></a>
+        <nav>
+            <a class="active" href="index.html">Play</a>
+            <a href="rules.html">How to Play</a>
+            <a href="stats.html">Statistics</a>
+        </nav>
+    </header>
+
+    <main class="page-wrap">
+        <section class="intro">
+            <h1>Connect 4</h1>
+            <p class="subheading">Get four in a row to win!</p>
+        </section>
+
+        <section class="setup-panel">
+            <form id="player-form">
+                <div class="name-field">
+                    <label for="player-one">Player 1 <span class="blue-dot"></span></label>
+                    <input type="text" id="player-one" placeholder="Enter a name" maxlength="15" required>
+                </div>
+                <div class="name-field">
+                    <label for="player-two">Player 2 <span class="red-dot"></span></label>
+                    <input type="text" id="player-two" placeholder="Enter a name" maxlength="15" required>
+                </div>
+                <button type="submit" class="button">Start game</button>
+            </form>
+        </section>
+
+        <section class="game-area">
+            <div class="game-top">
+                <div>
+                    <p class="eyebrow">CURRENT MATCH</p>
+                    <h2 id="status">Enter player names to begin</h2>
+                </div>
+                <button id="new-game" class="button button-outline" type="button">New game</button>
+            </div>
+
+            <div class="player-turns">
+                <div class="player-card" id="blue-card">
+                    <span class="turn-dot blue-dot"></span>
+                    <span id="blue-name">Player 1</span>
+                </div>
+                <div class="player-card" id="red-card">
+                    <span class="turn-dot red-dot"></span>
+                    <span id="red-name">Player 2</span>
+                </div>
+            </div>
+
+            <div id="board" class="board" aria-label="Connect four game board"></div>
+            <p class="board-note">Choose any column to drop your piece.</p>
+        </section>
+    </main>
+
+    <footer>Connect 4 <span>·</span> Trevor Engel 2026</footer>
+    <script src="script.js"></script>
+</body>
+</html>
